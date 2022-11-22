@@ -6,4 +6,4 @@
 
 4. Start the server on PC and make sure discord is running
 
-5. done ez
+5. done ez, swipe through added apps to test RPC
