@@ -1,0 +1,1 @@
+[tut](https://github.com/mustafakhalaf-git/AndroRPC/wiki/How-to-setup)
